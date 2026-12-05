@@ -27,10 +27,10 @@ All times are UTC.
 
 <!--STATUS-->
 
-- List refreshed: 2026-12-05T05:55:19Z
+- List refreshed: 2026-12-05T09:54:01Z
 - Sanctions lists read: 2026-12-02T17:17:12Z
-- Revocation last checked: 2026-12-05T04:27:10Z
-- CRLs read were issued between 2026-12-04T05:23:10Z and 2026-12-05T04:16:50Z
+- Revocation last checked: 2026-12-05T08:22:33Z
+- CRLs read were issued between 2026-12-04T08:53:29Z and 2026-12-05T08:12:35Z
 
 <!--/STATUS-->
 
@@ -91,7 +91,7 @@ publisher's date. Fetched is when the file was read.
 | `seco` | [Switzerland SECO sanctions](https://www.sesam.search.admin.ch/sesam-search-web/pages/downloadXmlGesamtliste.xhtml?lang=de&action=downloadXmlGesamtlisteAction) | Sanctions list | 2026-11-20 | 2026-12-02 |
 | `un` | [UN Security Council Consolidated List](https://scsanctions.un.org/resources/xml/en/consolidated.xml) | Sanctions list | 2026-12-02 | 2026-12-02 |
 | `canada` | [Canada Consolidated Autonomous Sanctions List](https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml) | Sanctions list | none | 2026-12-02 |
-|  | [CCADB](https://www.ccadb.org/resources) | CA operator and country | none | 2026-12-04 |
+|  | [CCADB](https://www.ccadb.org/resources) | CA operator and country | none | 2026-12-05 |
 |  | Certificate Transparency logs | Certificates and their DNS names, read continuously | none | 2026-12-05 |
 |  | Issuer CRLs | Revocation | none | 2026-12-05 |
 |  | OCSP | Revocation, where the certificate names a responder | none | 2026-12-05 |
