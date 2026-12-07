@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "generated_at": "2026-12-07T09:50:14Z",
+  "generated_at": "2026-12-07T11:51:16Z",
   "sanctions_lists_read_at": "2026-12-02T17:17:12Z",
   "revocation_checked_at": "2026-12-07T08:23:56Z",
   "crl_issued_min": "2026-12-06T08:23:37Z",
@@ -60,7 +60,7 @@
       "url": "https://www.ccadb.org/resources",
       "role": "CA operator and country",
       "published_date": null,
-      "fetched_date": "2026-12-06"
+      "fetched_date": "2026-12-07"
     },
     {
       "id": "",
@@ -30135,33 +30135,6 @@
       "censys": "https://platform.censys.io/certificates/3149693ed5bc506905a5230c4cc4f34c4ac054cc2b4f0de9815be6c9e289f361",
       "validation": "DV",
       "crl_this_update": "2026-12-07T07:57:35Z",
-      "revocation_checked_at": "2026-12-07T08:23:56Z",
-      "ocsp_status": "no_ocsp",
-      "ocsp_checked_at": "2026-12-07T09:24:58Z"
-    },
-    {
-      "ca": "Internet Security Research Group",
-      "ca_country": "United States of America",
-      "sanctions_list": "US",
-      "entity": "Torgovyi Dom Promelectronika OOO",
-      "entity_list": "ofac",
-      "entity_list_id": "43237",
-      "listed_on": "2023-05-19",
-      "programs": "RUSSIA-EO14024",
-      "domain": "contract.promelec.ru",
-      "listed_domain": "promelec.ru",
-      "domain_list": "seco",
-      "domain_list_id": "63977",
-      "domain_source_url": "https://www.seco.admin.ch/en/searching-for-subjects-sanctions",
-      "entry_type": "certificate",
-      "not_before": "2026-09-08T11:34:11Z",
-      "not_after": "2026-12-07T11:34:10Z",
-      "serial": "53a6297bd8f134970cf60cfb7acd42cbdb0",
-      "sha256": "a8f75ed15d269796dea97cec01ee2a6fd0fbb4fa549a9ada5da9ff2a2e0ccbdf",
-      "crt_sh": "https://crt.sh/?sha256=a8f75ed15d269796dea97cec01ee2a6fd0fbb4fa549a9ada5da9ff2a2e0ccbdf",
-      "censys": "https://platform.censys.io/certificates/a8f75ed15d269796dea97cec01ee2a6fd0fbb4fa549a9ada5da9ff2a2e0ccbdf",
-      "validation": "DV",
-      "crl_this_update": "2026-12-07T08:07:06Z",
       "revocation_checked_at": "2026-12-07T08:23:56Z",
       "ocsp_status": "no_ocsp",
       "ocsp_checked_at": "2026-12-07T09:24:58Z"
