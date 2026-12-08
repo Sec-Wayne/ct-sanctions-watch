@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "generated_at": "2026-12-08T09:50:47Z",
+  "generated_at": "2026-12-08T10:51:47Z",
   "sanctions_lists_read_at": "2026-12-02T17:17:12Z",
   "revocation_checked_at": "2026-12-08T08:26:47Z",
   "crl_issued_min": "2026-12-07T12:04:46Z",
@@ -60,7 +60,7 @@
       "url": "https://www.ccadb.org/resources",
       "role": "CA operator and country",
       "published_date": null,
-      "fetched_date": "2026-12-07"
+      "fetched_date": "2026-12-08"
     },
     {
       "id": "",
@@ -20739,33 +20739,6 @@
       "censys": "https://platform.censys.io/certificates/414355231996c763e1254289b635a463053ad2834e6d3749e7f204e62af0ca9d",
       "validation": "DV",
       "crl_this_update": "2026-12-08T08:03:48Z",
-      "revocation_checked_at": "2026-12-08T08:26:47Z",
-      "ocsp_status": "no_ocsp",
-      "ocsp_checked_at": "2026-12-08T09:38:29Z"
-    },
-    {
-      "ca": "Internet Security Research Group",
-      "ca_country": "United States of America",
-      "sanctions_list": "US",
-      "entity": "KAMI GROUP LIMITED LIABILITY COMPANY",
-      "entity_list": "ofac",
-      "entity_list_id": "45370",
-      "listed_on": "2023-11-02",
-      "programs": "RUSSIA-EO14024",
-      "domain": "stanki.ru",
-      "listed_domain": "stanki.ru",
-      "domain_list": "seco",
-      "domain_list_id": "70904",
-      "domain_source_url": "https://www.seco.admin.ch/en/searching-for-subjects-sanctions",
-      "entry_type": "certificate",
-      "not_before": "2026-09-09T09:59:15Z",
-      "not_after": "2026-12-08T09:59:14Z",
-      "serial": "51571021aadd71647966bbf4fc0857796c7",
-      "sha256": "5d8e4deb668cd0fdb058dc590cd778757cdfba66c14b0f73e65b4dcba0288b67",
-      "crt_sh": "https://crt.sh/?sha256=5d8e4deb668cd0fdb058dc590cd778757cdfba66c14b0f73e65b4dcba0288b67",
-      "censys": "https://platform.censys.io/certificates/5d8e4deb668cd0fdb058dc590cd778757cdfba66c14b0f73e65b4dcba0288b67",
-      "validation": "DV",
-      "crl_this_update": "2026-12-08T08:00:23Z",
       "revocation_checked_at": "2026-12-08T08:26:47Z",
       "ocsp_status": "no_ocsp",
       "ocsp_checked_at": "2026-12-08T09:38:29Z"
