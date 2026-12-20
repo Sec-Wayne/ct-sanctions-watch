@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "generated_at": "2026-12-20T09:50:42Z",
+  "generated_at": "2026-12-20T10:51:03Z",
   "sanctions_lists_read_at": "2026-12-10T12:33:09Z",
   "revocation_checked_at": "2026-12-20T08:40:49Z",
   "crl_issued_min": "2026-12-19T14:25:44Z",
@@ -60,7 +60,7 @@
       "url": "https://www.ccadb.org/resources",
       "role": "CA operator and country",
       "published_date": null,
-      "fetched_date": "2026-12-19"
+      "fetched_date": "2026-12-20"
     },
     {
       "id": "",
@@ -33618,33 +33618,6 @@
       "censys": "https://platform.censys.io/certificates/d5bcc435c87b070f37221f9fad690b59e25111c5ecde141ba2f315051da29e5b",
       "validation": "DV",
       "crl_this_update": "2026-12-20T07:49:08Z",
-      "revocation_checked_at": "2026-12-20T08:40:49Z",
-      "ocsp_status": "no_ocsp",
-      "ocsp_checked_at": "2026-12-20T09:27:54Z"
-    },
-    {
-      "ca": "Internet Security Research Group",
-      "ca_country": "United States of America",
-      "sanctions_list": "US",
-      "entity": "Skolkovo Institute of Science and Technology",
-      "entity_list": "ofac",
-      "entity_list_id": "38222",
-      "listed_on": "2022-08-02",
-      "programs": "RUSSIA-EO14024",
-      "domain": "bricsphotonics.skoltech.ru",
-      "listed_domain": "skoltech.ru",
-      "domain_list": "seco",
-      "domain_list_id": "61845",
-      "domain_source_url": "https://www.seco.admin.ch/en/searching-for-subjects-sanctions",
-      "entry_type": "certificate",
-      "not_before": "2026-09-21T10:45:52Z",
-      "not_after": "2026-12-20T10:45:51Z",
-      "serial": "5225e20a3fa22c82dfc6c1f0a223029c20d",
-      "sha256": "77eec92adcf8fc625b0118f81d5bb9edc25ddb006d397727cfc06be69e3e481c",
-      "crt_sh": "https://crt.sh/?sha256=77eec92adcf8fc625b0118f81d5bb9edc25ddb006d397727cfc06be69e3e481c",
-      "censys": "https://platform.censys.io/certificates/77eec92adcf8fc625b0118f81d5bb9edc25ddb006d397727cfc06be69e3e481c",
-      "validation": "DV",
-      "crl_this_update": "2026-12-20T08:05:06Z",
       "revocation_checked_at": "2026-12-20T08:40:49Z",
       "ocsp_status": "no_ocsp",
       "ocsp_checked_at": "2026-12-20T09:27:54Z"
