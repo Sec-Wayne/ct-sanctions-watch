@@ -27,10 +27,10 @@ All times are UTC.
 
 <!--STATUS-->
 
-- List refreshed: 2026-12-22T00:53:28Z
+- List refreshed: 2026-12-22T04:54:26Z
 - Sanctions lists read: 2026-12-10T12:33:09Z
-- Revocation last checked: 2026-12-22T00:39:44Z
-- CRLs read were issued between 2026-12-21T02:37:34Z and 2026-12-22T00:12:45Z
+- Revocation last checked: 2026-12-22T04:41:26Z
+- CRLs read were issued between 2026-12-21T05:38:28Z and 2026-12-22T04:16:03Z
 
 <!--/STATUS-->
 
@@ -94,6 +94,6 @@ publisher's date. Fetched is when the file was read.
 |  | [CCADB](https://www.ccadb.org/resources) | CA operator and country | none | 2026-12-21 |
 |  | Certificate Transparency logs | Certificates and their DNS names, read continuously | none | 2026-12-22 |
 |  | Issuer CRLs | Revocation | none | 2026-12-22 |
-|  | OCSP | Revocation, where the certificate names a responder | none | 2026-12-21 |
+|  | OCSP | Revocation, where the certificate names a responder | none | 2026-12-22 |
 
 <!--/SOURCES-->
