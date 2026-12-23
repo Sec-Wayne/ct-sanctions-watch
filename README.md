@@ -27,10 +27,10 @@ All times are UTC.
 
 <!--STATUS-->
 
-- List refreshed: 2026-12-22T23:51:47Z
+- List refreshed: 2026-12-23T01:51:04Z
 - Sanctions lists read: 2026-12-22T20:25:22Z
-- Revocation last checked: 2026-12-22T20:41:12Z
-- CRLs read were issued between 2026-12-21T21:07:02Z and 2026-12-22T20:16:11Z
+- Revocation last checked: 2026-12-23T00:39:06Z
+- CRLs read were issued between 2026-12-22T02:37:20Z and 2026-12-23T00:12:18Z
 
 <!--/STATUS-->
 
@@ -93,8 +93,8 @@ publisher's date. Fetched is when the file was read.
 | `un` | [UN Security Council Consolidated List](https://scsanctions.un.org/resources/xml/en/consolidated.xml) | Sanctions list | 2026-12-22 | 2026-12-22 |
 | `canada` | [Canada Consolidated Autonomous Sanctions List](https://www.international.gc.ca/world-monde/assets/office_docs/international_relations-relations_internationales/sanctions/sema-lmes.xml) | Sanctions list | none | 2026-12-22 |
 |  | [CCADB](https://www.ccadb.org/resources) | CA operator and country | none | 2026-12-22 |
-|  | Certificate Transparency logs | Certificates and their DNS names, read continuously | none | 2026-12-22 |
-|  | Issuer CRLs | Revocation | none | 2026-12-22 |
-|  | OCSP | Revocation, where the certificate names a responder | none | 2026-12-22 |
+|  | Certificate Transparency logs | Certificates and their DNS names, read continuously | none | 2026-12-23 |
+|  | Issuer CRLs | Revocation | none | 2026-12-23 |
+|  | OCSP | Revocation, where the certificate names a responder | none | 2026-12-23 |
 
 <!--/SOURCES-->
