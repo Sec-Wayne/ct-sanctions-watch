@@ -27,10 +27,10 @@ All times are UTC.
 
 <!--STATUS-->
 
-- List refreshed: 2026-12-26T03:52:42Z
+- List refreshed: 2026-12-26T05:52:34Z
 - Sanctions lists read: 2026-12-22T20:25:22Z
-- Revocation last checked: 2026-12-26T00:38:53Z
-- CRLs read were issued between 2026-12-25T02:07:12Z and 2026-12-26T00:13:28Z
+- Revocation last checked: 2026-12-26T04:40:22Z
+- CRLs read were issued between 2026-12-25T05:07:29Z and 2026-12-26T04:15:23Z
 
 <!--/STATUS-->
 
