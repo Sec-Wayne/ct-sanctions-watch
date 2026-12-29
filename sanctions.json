@@ -1,6 +1,6 @@
 {
   "format": 2,
-  "generated_at": "2026-12-29T09:53:36Z",
+  "generated_at": "2026-12-29T11:53:34Z",
   "sanctions_lists_read_at": "2026-12-22T20:25:22Z",
   "revocation_checked_at": "2026-12-29T08:42:03Z",
   "crl_issued_min": "2026-12-28T14:25:44Z",
@@ -68,7 +68,7 @@
       "url": "https://www.ccadb.org/resources",
       "role": "CA operator and country",
       "published_date": null,
-      "fetched_date": "2026-12-28"
+      "fetched_date": "2026-12-29"
     },
     {
       "id": "",
@@ -22016,33 +22016,6 @@
       "censys": "https://platform.censys.io/certificates/c61a78501b3c307b23f6c5573773c5a780a5ef8cb1835f8dcf92c7dbdd7ba78a",
       "validation": "DV",
       "crl_this_update": "2026-12-29T07:54:42Z",
-      "revocation_checked_at": "2026-12-29T08:42:03Z",
-      "ocsp_status": "no_ocsp",
-      "ocsp_checked_at": "2026-12-29T09:04:05Z"
-    },
-    {
-      "ca": "Internet Security Research Group",
-      "ca_country": "United States of America",
-      "sanctions_list": "US",
-      "entity": "JOINT STOCK CORPORATION SHIPBUILDING AND SHIP REPAIR TECHNOLOGY CENTER",
-      "entity_list": "ofac",
-      "entity_list_id": "49209",
-      "listed_on": "2024-06-12",
-      "programs": "RUSSIA-EO14024",
-      "domain": "mail.sstc.spb.ru",
-      "listed_domain": "sstc.spb.ru",
-      "domain_list": "seco",
-      "domain_list_id": "52512",
-      "domain_source_url": "https://www.seco.admin.ch/en/searching-for-subjects-sanctions",
-      "entry_type": "certificate",
-      "not_before": "2026-09-30T11:36:31Z",
-      "not_after": "2026-12-29T11:36:30Z",
-      "serial": "5b2373369ae56608ee8a55dfed4121a0399",
-      "sha256": "27f7017a023730dc2a05a23efb0427cef4a92668942dcfab82b369ea58a3a795",
-      "crt_sh": "https://crt.sh/?sha256=27f7017a023730dc2a05a23efb0427cef4a92668942dcfab82b369ea58a3a795",
-      "censys": "https://platform.censys.io/certificates/27f7017a023730dc2a05a23efb0427cef4a92668942dcfab82b369ea58a3a795",
-      "validation": "DV",
-      "crl_this_update": "2026-12-29T08:03:41Z",
       "revocation_checked_at": "2026-12-29T08:42:03Z",
       "ocsp_status": "no_ocsp",
       "ocsp_checked_at": "2026-12-29T09:04:05Z"
